@@ -11,13 +11,15 @@ Más de 20 sistemas construidos para clientes B2B, 8 de ellos en producción.
 
 ### Portfolio público
 
-→ **[satdata-portfolio](https://github.com/KamilSlodki/satdata-portfolio)**: el hub con los 15 casos públicos y el recuento completo del trabajo para clientes.
+→ **[satdata-portfolio](https://github.com/KamilSlodki/satdata-portfolio)**: el hub con los 17 casos públicos y el recuento completo del trabajo para clientes.
 
 **Productos propios**:
 
 - [`selloqr-showcase`](https://github.com/KamilSlodki/selloqr-showcase): SaaS B2B de sellado fiscal en producción contra la AEAT, con cliente de pago · 110+ ADRs · 6 000+ tests · 0 fugas entre clientes.
 - [`lynxaris-showcase`](https://github.com/KamilSlodki/lynxaris-showcase): **Lynxaris, Trade Risk Intelligence**. Screening de sanciones con matching difuso y reason codes auditables, control de doble uso y riesgo de rutas. Solo lo legal bloquea; el LLM nunca decide.
 - [`loopcoach-showcase`](https://github.com/KamilSlodki/loopcoach-showcase): sistema personal de rendimiento con la pulsera Polar Loop y registro por Telegram (texto, voz y fotos). Motores deterministas calculan; el LLM solo explica y un verificador descarta las cifras que no estén en el expediente calculado.
+- [`resols-platform-showcase`](https://github.com/KamilSlodki/resols-platform-showcase): plataforma multicliente de inteligencia operativa para estudios de arquitectura e ingeniería (producto de RESOLS, software por SatData).
+- [`satdata-engineering-system-showcase`](https://github.com/KamilSlodki/satdata-engineering-system-showcase): **Central**, el sistema con el que mantengo fiables unos 30 repositorios construidos con agentes de IA. Resultados medidos y límites; el sistema es privado.
 
 **Casos de cliente (anonimizados)**:
 
